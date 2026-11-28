@@ -13,11 +13,11 @@ Python developer from Alexandria, Egypt. I build websites, apps and games, and I
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Projects
-- [PythonYoutube](https://github.com/7ussein-hup/PythonYoutube): Python scripts I wrote while following YouTube tutorials
+- [PythonYoutube](https://github.com/7ussein-hup/PythonYoutube): my fork of HitraNOfficial's Python scripts from YouTube videos, which I study and experiment with
 
 ## Currently
 - Learning web security and bug bounty methodology
-- Building more Python projects to add here
+- Building my own Python projects to add here
 
 ## Open to
 Freelance Python work and collaboration on web, app and game projects.
